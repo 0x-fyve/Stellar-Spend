@@ -3,6 +3,8 @@ import boto3
 import os
 from datetime import datetime, timedelta
 
+import utils.transport
+import utils.session
 ce_client = boto3.client('ce')
 ec2_client = boto3.client('ec2')
 rds_client = boto3.client('rds')
