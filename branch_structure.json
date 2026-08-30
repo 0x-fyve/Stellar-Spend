@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "issue-1049-currency-conversion-tests",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "issue-1049-currency-conversion-tests": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "issue-1049-currency-conversion-tests",
+    "origin"
+  ]
+}
